@@ -5,7 +5,7 @@ packages:
 catalog:
   '@better-auth/expo': ^1.4.7
   '@orpc/client': ^1.13.0
-  '@orpc/openapi': 1.13.0
+  '@orpc/openapi': 1.13.9
   '@orpc/server': ^1.13.0
   '@orpc/tanstack-query': ^1.13.0
   '@orpc/zod': 1.13.0
